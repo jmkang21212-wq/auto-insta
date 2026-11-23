@@ -1,0 +1,15 @@
+{
+ "corp": "엠비디",
+ "rcept_no": "20261117000038",
+ "date": "2026-11-23",
+ "n": 6,
+ "status": "pending",
+ "source_run": "run1",
+ "format": "reel",
+ "reel": "reel.mp4",
+ "phase": "listing",
+ "subscription_start": "2026-11-12",
+ "ai_generated": true,
+ "market": "KR",
+ "publish_at": "2026-11-23T13:00:00+09:00"
+}
