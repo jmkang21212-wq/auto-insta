@@ -1,0 +1,15 @@
+{
+ "corp": "마더스제약",
+ "rcept_no": "20261125000378",
+ "date": "2026-12-01",
+ "n": 10,
+ "status": "pending",
+ "source_run": "run1",
+ "format": "reel",
+ "reel": "reel.mp4",
+ "phase": "pre",
+ "subscription_start": "2026-12-08",
+ "ai_generated": true,
+ "market": "KR",
+ "publish_at": null
+}
