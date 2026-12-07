@@ -1,0 +1,15 @@
+{
+ "corp": "엠디에스코리아",
+ "rcept_no": "20261203000078",
+ "date": "2026-12-07",
+ "n": 10,
+ "status": "pending",
+ "source_run": "run1",
+ "format": "reel",
+ "reel": "reel.mp4",
+ "phase": "pre",
+ "subscription_start": "2026-12-14",
+ "ai_generated": true,
+ "market": "KR",
+ "publish_at": "2026-12-07T15:00:00+09:00"
+}
