@@ -11,5 +11,11 @@
  "subscription_start": "2026-12-09",
  "ai_generated": true,
  "market": "KR",
- "publish_at": "2026-12-08T19:00:00+09:00"
+ "publish_at": "2026-12-08T19:00:00+09:00",
+ "telegram": {
+  "message_id": 268,
+  "chat_id": 8647980564,
+  "format": "reel",
+  "sent_at": "2026-12-08T17:00:20.483669+09:00"
+ }
 }
