@@ -1,0 +1,15 @@
+{
+ "corp": "인터엑스",
+ "rcept_no": "20261208000137",
+ "date": "2026-12-08",
+ "n": 6,
+ "status": "pending",
+ "source_run": "run1",
+ "format": "reel",
+ "reel": "reel.mp4",
+ "phase": "post",
+ "subscription_start": "2026-12-09",
+ "ai_generated": true,
+ "market": "KR",
+ "publish_at": "2026-12-08T19:00:00+09:00"
+}
